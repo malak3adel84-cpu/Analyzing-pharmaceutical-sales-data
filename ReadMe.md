@@ -93,3 +93,12 @@ pip install pandas matplotlib numpy jupyter
 ## Author
 
 Data Analysis Project – Pharmaceutical Sales Analysis
+## Dataset License and Attribution
+
+The dataset used in this project is provided under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
+
+- Source: [Pharma Sales Data – Kaggle](https://www.kaggle.com/datasets/milanzdravkovic/pharma-sales-data)
+- License: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- Changes: The original dataset was used for exploratory data analysis. No changes were made to the original CSV file.
+
+This project is for educational and non-commercial purposes only.
