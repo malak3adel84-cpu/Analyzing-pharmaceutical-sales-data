@@ -103,4 +103,4 @@ The dataset used in this project is provided under the **Creative Commons Attrib
 
 This project is for educational and non-commercial purposes only.
 
-Project URL: https://github.com/malak3adel84-cpu/Analyzing-pharmaceutical-sales-data
+Project URL: https://roadmap.sh/projects/pharmaceutical-sales-data
