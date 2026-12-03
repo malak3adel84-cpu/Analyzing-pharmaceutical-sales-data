@@ -102,3 +102,4 @@ The dataset used in this project is provided under the **Creative Commons Attrib
 - Changes: The original dataset was used for exploratory data analysis. No changes were made to the original CSV file.
 
 This project is for educational and non-commercial purposes only.
+Project URL: https://github.com/malak3adel84-cpu/Analyzing-pharmaceutical-sales-data
